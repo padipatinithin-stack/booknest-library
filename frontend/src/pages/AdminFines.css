@@ -1,0 +1,89 @@
+
+.admin-fines-page {
+  padding: 30px;
+  min-height: 100vh;
+  background: #f8fafc;
+  font-family: Arial, sans-serif;
+}
+
+.admin-fines-page h1 {
+  color: #1e293b;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.admin-fines-page .back-button {
+  background: #475569;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.admin-fines-page .back-button:hover {
+  background: #334155;
+}
+
+.fine-summary {
+  background: white;
+  padding: 20px;
+  margin: 15px 0 25px;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.fine-summary h3 {
+  color: #475569;
+  margin: 0 0 10px;
+}
+
+.fine-summary h2 {
+  color: #2563eb;
+  margin: 0;
+  font-size: 30px;
+}
+
+.fine-summary p {
+  color: #64748b;
+}
+
+.fines-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+}
+
+.fines-table {
+  width: 100%;
+  min-width: 1000px;
+  border-collapse: collapse;
+}
+
+.fines-table th {
+  background: #1e293b;
+  color: white;
+  padding: 15px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.fines-table td {
+  padding: 14px 15px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155;
+  white-space: nowrap;
+}
+
+.fines-table tbody tr:hover {
+  background: #f1f5f9;
+}
+
+@media (max-width: 768px) {
+  .admin-fines-page {
+    padding: 18px;
+  }
+}
